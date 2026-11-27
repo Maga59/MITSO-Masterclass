@@ -142,7 +142,7 @@ html
 
     <script>
         // ВСТАВЬ СЮДА ССЫЛКУ ИЗ GOOGLE APPS SCRIPT
-        const scriptURL = 'ВСТАВЬ_СЮДА_URL_ВЕБ_ПРИЛОЖЕНИЯ';
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxxsuzmUB59VqlweYgSiiaMaTZJV3SdR9ocPiH0I4HYsOvqVxZvIfEJtID6d98mXw55Nw/exec';
         
         const form = document.getElementById('regForm');
         const btn = document.getElementById('submitBtn');
