@@ -1,0 +1,173 @@
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Неделя Азербайджанской Республики — Мастер-класс по кавказским танцам</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <span class="badge">Неделя Азербайджанской Республики</span>
+            <h1>Мастер-классы по кавказским танцам</h1>
+            <p class="subtitle">Погрузись в ритм, грацию и энергию лезгинки в Международном университете «МИТСО»</p>
+            <div class="hero-info">
+                <span>📍 ФОК, Международный университет «МИТСО»</span>
+                <span>🕒 13:00 – 15:00</span>
+            </div>
+            <a href="#register" class="btn-primary">Записаться на мастер-класс</a>
+        </div>
+    </header>
+
+    <section class="teacher container">
+        <div class="teacher-card">
+            <img src="images/teacher.jpg" alt="Гаджиев Мухаммед Исмаил оглы" onerror="this.style.display='none'">
+            <div class="teacher-text">
+                <span class="label">Хореограф-наставник</span>
+                <h2>Гаджиев Мухаммед Исмаил оглы</h2>
+                <p>Солист ансамбля <strong>«Кавказ»</strong>. Проведёт серию интенсивных занятий с постановкой базовых элементов, пластики и парного взаимодействия.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="schedule container">
+        <h2>Программа мастер-классов</h2>
+        <div class="cards-grid">
+            <div class="card">
+                <div class="date">08.12.2026 • Вторник</div>
+                <h3>Женская лезгинка</h3>
+                <p>Отработка плавности движений, осанки, работы рук и грациозной подачи в женском танце.</p>
+                <div class="card-footer">13:00 – 15:00 • ФОК МИТСО</div>
+            </div>
+
+            <div class="card">
+                <div class="date">09.12.2026 • Среда</div>
+                <h3>Мужская лезгинка</h3>
+                <p>Динамика, характер, чёткость шагов, ритмика и техника исполнения мужской партии.</p>
+                <div class="card-footer">13:00 – 15:00 • ФОК МИТСО</div>
+            </div>
+
+            <div class="card highlight">
+                <div class="date">10.12.2026 • Четверг</div>
+                <h3>Парный танец (совмещение)</h3>
+                <p>Объединение мужской и женской партий. Взаимодействие в паре и финальная танцевальная связка.</p>
+                <div class="card-footer">13:00 – 15:00 • ФОК МИТСО</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="dresscode container">
+        <div class="dresscode-card">
+            <h2>Форма одежды и правила участия</h2>
+            <p class="dresscode-intro">Чтобы занятия прошли комфортно и безопасно для всех участников, пожалуйста, придерживайтесь следующего дресс-кода:</p>
+            <div class="dresscode-grid">
+                <div class="dress-item">
+                    <span class="dress-icon">👖</span>
+                    <div>
+                        <h4>Свободный низ</h4>
+                        <p>Удобные спортивные чёрные штаны (желательно широкие, не сковывающие шаг и движения).</p>
+                    </div>
+                </div>
+                <div class="dress-item">
+                    <span class="dress-icon">👕</span>
+                    <div>
+                        <h4>Свободный верх</h4>
+                        <p>Чёрная футболка (можно широкую / оверсайз для максимального удобства в танце).</p>
+                    </div>
+                </div>
+                <div class="dress-item">
+                    <span class="dress-icon">👟</span>
+                    <div>
+                        <h4>Сменная обувь</h4>
+                        <p>Обязательна чистая сменная спортивная или танцевальная обувь для зала ФОК.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="register" class="register container">
+        <div class="form-wrapper">
+            <h2>Регистрация участников</h2>
+            <p class="form-desc">Выберите дни посещения и заполните данные. Если вы идёте только на сольный день (08.12 или 09.12), заполните только своё поле.</p>
+            
+            <form id="regForm">
+                
+                <div class="form-group">
+                    <label class="group-title">Выберите дни мастер-класса:</label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="День_1_Женская" value="08.12 Женская лезгинка">
+                        08.12 (Вт) — Женская лезгинка
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="День_2_Мужская" value="09.12 Мужская лезгинка">
+                        09.12 (Ср) — Мужская лезгинка
+                    </label>
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="День_3_Парный" value="10.12 Парный танец" checked>
+                        10.12 (Чт) — Парный танец (девушки и парни)
+                    </label>
+                </div>
+
+                <div class="partner-block">
+                    <h3>Данные партнёра (парень)</h3>
+                    <input type="text" name="ФИО_Парня" placeholder="ФИО партнёра полностью">
+                    <input type="text" name="Группа_Парня" placeholder="Учебная группа (например: 2141)">
+                </div>
+
+                <div class="partner-block">
+                    <h3>Данные партнёрши (девушка)</h3>
+                    <input type="text" name="ФИО_Девушки" placeholder="ФИО партнёрши полностью">
+                    <input type="text" name="Группа_Девушки" placeholder="Учебная группа (например: 2142)">
+                </div>
+
+                <div class="partner-block">
+                    <h3>Контакт для связи</h3>
+                    <input type="text" name="Контакты" placeholder="Telegram (@username) или номер телефона" required>
+                    <input type="text" name="Email" placeholder="Электронная почта (необязательно)">
+                </div>
+
+                <button type="submit" id="submitBtn" class="btn-submit">Записаться на мастер-класс</button>
+                <p id="statusMsg" style="text-align:center; margin-top:15px; font-weight:bold; color:#facc15;"></p>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>Международный университет «МИТСО» • Неделя Азербайджанской Республики • 2026</p>
+    </footer>
+
+    <script>
+        // ВСТАВЬ СЮДА ССЫЛКУ ИЗ GOOGLE APPS SCRIPT
+        const scriptURL = 'ВСТАВЬ_СЮДА_URL_ВЕБ_ПРИЛОЖЕНИЯ';
+        
+        const form = document.getElementById('regForm');
+        const btn = document.getElementById('submitBtn');
+        const statusMsg = document.getElementById('statusMsg');
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            btn.disabled = true;
+            btn.textContent = 'Отправка заявки...';
+            statusMsg.textContent = '';
+
+            fetch(scriptURL, { method: 'POST', body: new FormData(form), mode: 'no-cors' })
+                .then(() => {
+                    statusMsg.textContent = '✅ Заявка успешно отправлена! Ждём вас на мастер-классе.';
+                    form.reset();
+                    btn.disabled = false;
+                    btn.textContent = 'Записаться на мастер-класс';
+                })
+                .catch(error => {
+                    statusMsg.textContent = '❌ Ошибка отправки. Проверьте интернет и попробуйте снова.';
+                    btn.disabled = false;
+                    btn.textContent = 'Записаться на мастер-класс';
+                });
+        });
+    </script>
+
+</body>
+</html>
